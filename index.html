@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The L Station ChopHouse website concept</title>
+<!-- LAUNCH: remove the next line so search engines can index the site. -->
+<meta name="robots" content="noindex, nofollow">
+<!-- Used only by the Claude preview. Safe to delete. -->
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Concept site for The L Station ChopHouse, a steakhouse at 455 W North Ave in Old Town, Chicago. Not the restaurant's live site.">
+<meta name="theme-color" content="#0d0a0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;600;700;800&family=Spectral:ital,wght@0,400;0,600;1,300;1,400&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main" data-skip>Skip to content</a>
+
+<!-- LAUNCH: remove this concept strip. -->
+<div class="concept-strip" role="note">
+  <div class="wrap">
+    <span>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</span>
+    <button type="button" data-concept-open>About this concept</button>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#/home" aria-label="The L Station ChopHouse, home">
+      <b>The L Station</b>
+      <span>ChopHouse</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" id="nav-toggle">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="#/menu" data-nav="menu">Menu</a>
+      <a href="#/brunch" data-nav="brunch">Sunday brunch</a>
+      <a href="#/private" data-nav="private">Private dining</a>
+      <a href="#/story" data-nav="story">Story</a>
+      <a href="#/visit" data-nav="visit">Visit</a>
+      <a class="btn btn-red btn-sm" href="#/reserve" data-nav="reserve">Reserve</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ================= HOME ================= -->
+<section class="page" data-route="home" data-title="The L Station ChopHouse">
+  <div class="hero">
+    <picture>
+      <source media="(max-width: 40rem)" srcset="img/room-booths-portrait.webp">
+      <img src="img/room-booths-1800.webp" srcset="img/room-booths-900.webp 900w, img/room-booths-1800.webp 1800w" sizes="100vw" width="1800" height="990" alt="Dining room with red leather booths, black tables and red velvet curtains under red pendant lamps" fetchpriority="high">
+    </picture>
+    <div class="wrap">
+      <p class="eyebrow">Old Town, Chicago</p>
+      <h1>Steaks, seafood and Southern soul on North Avenue.</h1>
+      <p class="lede">Dinner Wednesday through Sunday. A brunch buffet every Sunday. Private dining in the Gold Room for up to 40 guests.</p>
+      <form class="reserve" data-reserve aria-label="Find a table" novalidate>
+        <div class="field">
+          <label for="rv-home-size">Party</label>
+          <select id="rv-home-size" data-reserve-size></select>
+        </div>
+        <div class="field">
+          <label for="rv-home-date">Date</label>
+          <input type="date" id="rv-home-date" data-reserve-date>
+        </div>
+        <a class="btn btn-red" data-reserve-go href="https://www.sevenrooms.com/explore/thelstationchophouse/reservations/create/search/" target="_blank" rel="noopener">See open times</a>
+        <p class="small soft reserve-note" data-reserve-note aria-live="polite">Times and confirmation happen on SevenRooms, the restaurant's reservation system. It opens with your party and date filled in.</p>
+      </form>
+    </div>
+  </div>
+
+  <section class="section" aria-labelledby="home-steaks">
+    <div class="wrap">
+      <div class="split">
+        <div class="stack-lg">
+          <div class="section-head">
+            <p class="eyebrow">From the grill</p>
+            <h2 class="h2" id="home-steaks">Steaks and chops</h2>
+          </div>
+          <div class="menu-list" data-menu-section="Steaks &amp; Chops"></div>
+          <div class="btn-row">
+            <a class="btn btn-ghost" href="#/menu">Full dinner menu</a>
+          </div>
+        </div>
+        <figure class="photo">
+          <img src="img/short-ribs.webp" width="840" height="938" loading="lazy" alt="Braised short rib topped with crispy fried onions over a creamy white starch">
+          <figcaption>Short Ribs. Slow roasted Angus short rib with bourbon pan gravy. $50.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section curtain band-curtain" aria-labelledby="home-brunch">
+    <div class="wrap">
+      <div class="split">
+        <div class="panel">
+          <p class="eyebrow">Sundays, 11 AM to 3 PM</p>
+          <h2 class="h2" id="home-brunch">Lovers &amp; Friends Brunch</h2>
+          <p class="price-big">$55<small>All you can eat buffet, per person</small></p>
+          <p>Short ribs, chicken wings, shrimp scampi, white cheddar grits, waffles, French toast and more on the buffet. Bottomless mimosas or Hugo spritz are $35.</p>
+          <div class="btn-row">
+            <a class="btn" href="#/brunch">Brunch menu</a>
+            <a class="btn btn-ghost" href="#/reserve">Reserve brunch</a>
+          </div>
+        </div>
+        <figure class="photo">
+          <img src="img/brunch-french-toast.webp" width="840" height="938" loading="lazy" alt="Two plates of French toast with berries and whipped cream on a black table in front of a red booth">
+          <figcaption>French toast from the Sunday brunch menu.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="home-gold">
+    <div class="wrap">
+      <div class="gold-box">
+        <p class="eyebrow gold">Private dining</p>
+        <h2 class="h2" id="home-gold">The Gold Room</h2>
+        <p class="measure">A private room for up to 40 seated guests, with flexible layouts. Birthdays, client dinners, holiday parties, proposals. See the food and beverage minimum for your date before you ask.</p>
+        <div class="facts">
+          <div class="fact"><b>40</b><span>seated guests</span></div>
+          <div class="fact"><b>2.5</b><span>hours per event</span></div>
+          <div class="fact"><b>$1,500</b><span>lowest minimum, Sunday brunch</span></div>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="#/private">Check your date</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="home-plates">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">From the kitchen</p>
+        <h2 class="h2" id="home-plates">Seafood, chops and sides</h2>
+      </div>
+      <div class="plates">
+        <img src="img/plate-1.webp" width="470" height="526" loading="lazy" alt="Golden fried bites over slaw on a white plate">
+        <img src="img/plate-2.webp" width="471" height="526" loading="lazy" alt="Seared salmon fillet topped with fresh greens in a light sauce">
+        <img src="img/plate-3.webp" width="470" height="526" loading="lazy" alt="Grilled chop topped with a golden cake and herbs">
+        <img src="img/plate-4.webp" width="471" height="526" loading="lazy" alt="Baked side dish in a white oval dish">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="home-visit">
+    <div class="wrap">
+      <div class="info-grid">
+        <div class="stack">
+          <p class="eyebrow">Find us</p>
+          <h2 class="h2" id="home-visit">455 W North Ave</h2>
+          <p>Old Town, at North and Cleveland. Near the Sedgwick Brown and Purple Line station.</p>
+          <p class="contact-line"><a href="tel:+13123662195">(312) 366-2195</a></p>
+          <div class="btn-row">
+            <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=455%20W%20North%20Ave%2C%20Chicago%2C%20IL%2060610%2C%20USA" target="_blank" rel="noopener">Directions</a>
+            <a class="btn btn-ghost" href="#/visit">Hours and dress code</a>
+          </div>
+        </div>
+        <div>
+          <table class="hours" data-hours><caption class="eyebrow" style="text-align:left;padding-bottom:0.5rem">Hours</caption><tbody></tbody></table>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= MENU ================= -->
+<section class="page" data-route="menu" data-title="Menu" hidden>
+  <div class="page-head curtain">
+    <div class="wrap">
+      <p class="eyebrow">Dinner and Sunday brunch</p>
+      <h1 class="h1" data-page-heading tabindex="-1">Menu</h1>
+    </div>
+  </div>
+  <div class="menu-tools">
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="Menus">
+        <button class="tab" role="tab" type="button" id="tab-dinner" aria-controls="menu-root" aria-selected="true" data-menu-tab="dinner">Dinner</button>
+        <button class="tab" role="tab" type="button" id="tab-brunch" aria-controls="menu-root" aria-selected="false" data-menu-tab="brunch" tabindex="-1">Sunday brunch</button>
+      </div>
+      <div class="chips" id="menu-chips" aria-label="Jump to a section"></div>
+    </div>
+  </div>
+  <div class="section">
+    <div class="wrap">
+      <div id="menu-root" role="tabpanel" aria-labelledby="tab-dinner" class="stack-lg"></div>
+      <p class="small soft" style="margin-top:2.5rem">Menu and prices as published on thelstation.com on November 26, 2026.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESERVE ================= -->
+<section class="page" data-route="reserve" data-title="Reserve" hidden>
+  <div class="page-head curtain">
+    <div class="wrap">
+      <p class="eyebrow">Tables</p>
+      <h1 class="h1" data-page-heading tabindex="-1">Reserve</h1>
+      <p>Pick your party and date. Open times and the confirmation are on SevenRooms, the restaurant's reservation system.</p>
+    </div>
+  </div>
+  <div class="section">
+    <div class="wrap">
+      <div class="info-grid">
+        <div class="stack-lg">
+          <form class="reserve" data-reserve aria-label="Find a table" novalidate style="grid-template-columns:1fr">
+            <div class="field">
+              <label for="rv-page-size">Party</label>
+              <select id="rv-page-size" data-reserve-size></select>
+            </div>
+            <div class="field">
+              <label for="rv-page-date">Date</label>
+              <input type="date" id="rv-page-date" data-reserve-date>
+            </div>
+            <a class="btn btn-red" data-reserve-go href="https://www.sevenrooms.com/explore/thelstationchophouse/reservations/create/search/" target="_blank" rel="noopener">See open times</a>
+            <p class="small soft reserve-note" data-reserve-note aria-live="polite">SevenRooms opens in a new tab with your party and date filled in.</p>
+          </form>
+          <div class="notice">
+            <p><b>Planning for a group?</b></p>
+            <p>Ask about the Gold Room, the private dining room for up to 40 guests. <a href="#/private">See minimums and send an inquiry</a>.</p>
+          </div>
+          <p>Prefer to call? <a href="tel:+13123662195">(312) 366-2195</a></p>
+        </div>
+        <div class="stack-lg">
+          <table class="hours" data-hours><caption class="eyebrow" style="text-align:left;padding-bottom:0.5rem">Hours</caption><tbody></tbody></table>
+          <div class="stack">
+            <h2 class="h3">Dress code</h2>
+            <p>Smart casual. No athletic wear, tank tops, graphic tees, flip-flops or hats indoors. <a href="#/visit">Full dress code</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRIVATE DINING ================= -->
+<section class="page" data-route="private" data-title="Private dining" hidden>
+  <div class="page-head curtain">
+    <div class="wrap">
+      <p class="eyebrow">Private dining</p>
+      <h1 class="h1" data-page-heading tabindex="-1">The Gold Room</h1>
+      <p>A private room for up to 40 seated guests. Check the minimum for your date, then send your inquiry.</p>
+    </div>
+  </div>
+
+  <section class="section" aria-labelledby="pd-room">
+    <div class="wrap">
+      <div class="split">
+        <div class="stack-lg">
+          <h2 class="h2" id="pd-room">The room</h2>
+          <div class="facts">
+            <div class="fact"><b>40</b><span>seated guests, flexible layouts</span></div>
+            <div class="fact"><b>2.5</b><span>hours per event</span></div>
+            <div class="fact"><b>$200</b><span>per added hour, if available</span></div>
+          </div>
+          <p class="measure">Birthdays, anniversaries, proposals, corporate dinners, client entertainment, networking events and holiday parties.</p>
+        </div>
+        <div class="slot" role="img" aria-label="Photo slot for the Gold Room">
+          <b>Photo slot</b>
+          <span>The Gold Room, set for dinner. Owner to supply.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="pd-how">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow gold">How it works</p>
+        <h2 class="h2" id="pd-how">Three stops</h2>
+      </div>
+      <ol class="line">
+        <li><b>Check your date</b><span>Enter the date and guest count. The food and beverage minimum shows right away.</span></li>
+        <li><b>Send the inquiry</b><span>Tell us about the event and how you like to be reached.</span></li>
+        <li><b>We confirm</b><span>The events team contacts you about availability and the details.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="pd-mins">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow gold">Food and beverage minimums</p>
+        <h2 class="h2" id="pd-mins">Minimums by day</h2>
+        <p class="measure">These are minimum spends for the event, not per person prices. They apply regardless of party size and depend on the day.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="mins" id="mins-table">
+          <thead><tr><th scope="col">Day</th><th scope="col">Guests</th><th scope="col">Minimum</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="pd-form-h">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow gold">Inquiry</p>
+        <h2 class="h2" id="pd-form-h">Plan your event</h2>
+      </div>
+      <form id="pd-form" class="stack-lg" novalidate>
+        <div class="split" style="align-items:start">
+          <fieldset class="stack">
+            <legend class="h3" style="margin-bottom:1rem">Your event</legend>
+            <div class="form-grid">
+              <div class="field">
+                <label for="pd-date">Preferred date</label>
+                <input type="date" id="pd-date" name="date" required>
+                <span class="err" id="pd-date-err" hidden>Choose a date.</span>
+              </div>
+              <div class="field">
+                <label for="pd-time">Start time</label>
+                <input type="time" id="pd-time" name="time" required>
+                <span class="err" id="pd-time-err" hidden>Choose a start time.</span>
+              </div>
+              <div class="field">
+                <label for="pd-guests">Guests</label>
+                <input type="number" id="pd-guests" name="guests" min="1" max="40" inputmode="numeric" required>
+                <span class="err" id="pd-guests-err" hidden>Enter a guest count from 1 to 40.</span>
+              </div>
+              <div class="field" id="pd-meal-field" hidden>
+                <label for="pd-meal">Sunday service</label>
+                <select id="pd-meal" name="meal">
+                  <option value="dinner">Dinner</option>
+                  <option value="brunch">Brunch</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="pd-type">Type of event</label>
+                <select id="pd-type" name="type" required>
+                  <option value="">Choose one</option>
+                  <option>Birthday Celebration</option>
+                  <option>Corporate</option>
+                  <option>Anniversary</option>
+                  <option>Proposal</option>
+                  <option>Client Entertainment</option>
+                  <option>Networking Event</option>
+                  <option>Holiday Party</option>
+                  <option>Other</option>
+                </select>
+                <span class="err" id="pd-type-err" hidden>Choose an event type.</span>
+              </div>
+              <div class="field">
+                <label for="pd-alt-date">Alternate date (optional)</label>
+                <input type="date" id="pd-alt-date" name="altDate">
+              </div>
+              <div class="field">
+                <label for="pd-alt-time">Alternate time (optional)</label>
+                <input type="time" id="pd-alt-time" name="altTime">
+              </div>
+              <div class="field full">
+                <label for="pd-duration">Duration</label>
+                <select id="pd-duration" name="duration">
+                  <option>2.5 hours</option>
+                  <option>4 hours</option>
+                  <option>5 hours</option>
+                </select>
+                <span class="hint">Events include 2.5 hours. Added time is $200 per hour, if available.</span>
+              </div>
+            </div>
+          </fieldset>
+          <div class="gold-box" aria-live="polite" id="pd-estimate">
+            <p class="eyebrow gold">Minimum for your date</p>
+            <p class="estimate" id="pd-estimate-amt">$1,500 to $3,000</p>
+            <p class="small" id="pd-estimate-note">Enter a date and guest count to see the food and beverage minimum that applies.</p>
+          </div>
+        </div>
+
+        <fieldset class="stack">
+          <legend class="h3" style="margin-bottom:1rem">Your details</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label for="pd-name">Primary contact name</label>
+              <input type="text" id="pd-name" name="name" autocomplete="name" required>
+              <span class="err" id="pd-name-err" hidden>Enter your name.</span>
+            </div>
+            <div class="field">
+              <label for="pd-company">Company or organization (optional)</label>
+              <input type="text" id="pd-company" name="company" autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="pd-email">Email</label>
+              <input type="email" id="pd-email" name="email" autocomplete="email" required>
+              <span class="err" id="pd-email-err" hidden>Enter an email address like name@example.com.</span>
+            </div>
+            <div class="field">
+              <label for="pd-phone">Phone</label>
+              <input type="tel" id="pd-phone" name="phone" autocomplete="tel" required>
+              <span class="err" id="pd-phone-err" hidden>Enter a phone number.</span>
+            </div>
+            <fieldset class="field full">
+              <legend class="legend" style="margin-bottom:0.35rem">Preferred way to reach you</legend>
+              <div class="choices">
+                <label for="pd-contact-phone"><input type="radio" id="pd-contact-phone" name="contact" value="Phone" checked> Phone</label>
+                <label for="pd-contact-email"><input type="radio" id="pd-contact-email" name="contact" value="Email"> Email</label>
+                <label for="pd-contact-text"><input type="radio" id="pd-contact-text" name="contact" value="Text"> Text</label>
+              </div>
+            </fieldset>
+            <div class="field full">
+              <label for="pd-notes">Anything we should know (optional)</label>
+              <textarea id="pd-notes" name="notes"></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="btn-row">
+          <button class="btn btn-gold" type="submit">Send inquiry</button>
+        </div>
+        <p class="small soft">Demo form. On this concept it saves to a demo inbox in your browser and sends nothing to the restaurant.</p>
+        <div class="notice good" id="pd-done" role="status" hidden tabindex="-1">
+          <p><b>Saved to the demo inbox</b></p>
+          <p>Nothing was sent to the restaurant. On the live site this would reach the events team. <a href="#/admin">Open the demo staff inbox</a>.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</section>
+
+<!-- ================= STORY ================= -->
+<section class="page" data-route="story" data-title="Story" hidden>
+  <div class="page-head curtain">
+    <div class="wrap">
+      <p class="eyebrow">About</p>
+      <h1 class="h1" data-page-heading tabindex="-1">Our story</h1>
+    </div>
+  </div>
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="stack measure">
+          <p class="lede">The L Station ChopHouse is a steakhouse in Chicago's Old Town, on West North Avenue.</p>
+          <p>It grew out of the original L Station, a family-run restaurant known for a lively room and soulful cooking. The ChopHouse brings the same hospitality to a new room with steakhouse fare and dishes prepared with care.</p>
+          <p>The kitchen works with Prime and Wagyu beef and fresh seafood. Steaks are flame grilled. Around them is Southern cooking: gumbo, collard greens, fried green tomatoes, cheddar biscuits.</p>
+          <div class="btn-row">
+            <a class="btn" href="#/menu">See the menu</a>
+            <a class="btn btn-ghost" href="#/reserve">Reserve</a>
+          </div>
+        </div>
+        <figure class="photo">
+          <img src="img/room-booths-900.webp" width="900" height="495" loading="lazy" alt="Row of red leather booths along a wall of red velvet curtains" style="aspect-ratio:900/495">
+          <figcaption>The dining room at 455 W North Ave.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section class="section" aria-labelledby="story-expect">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" id="story-expect">Good to know</h2>
+      </div>
+      <div class="info-grid">
+        <div class="stack">
+          <h3 class="h3">Dress code</h3>
+          <p>Smart casual. See the <a href="#/visit">full dress code</a> before you come.</p>
+        </div>
+        <div class="stack">
+          <h3 class="h3">Sunday brunch</h3>
+          <p>Lovers &amp; Friends Brunch runs Sundays from 11 AM to 3 PM. The buffet is $55 per person. <a href="#/brunch">Brunch menu</a>.</p>
+        </div>
+        <div class="stack">
+          <h3 class="h3">Private dining</h3>
+          <p>The Gold Room seats up to 40. <a href="#/private">See minimums and send an inquiry</a>.</p>
+        </div>
+        <div class="stack">
+          <h3 class="h3">Follow along</h3>
+          <p><a href="https://www.instagram.com/thelstationchophouse" target="_blank" rel="noopener">@thelstationchophouse on Instagram</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= VISIT ================= -->
+<section class="page" data-route="visit" data-title="Visit" hidden>
+  <div class="page-head curtain">
+    <div class="wrap">
+      <p class="eyebrow">Hours, directions, contact</p>
+      <h1 class="h1" data-page-heading tabindex="-1">Visit</h1>
+    </div>
+  </div>
+  <section class="section">
+    <div class="wrap">
+      <div class="info-grid">
+        <div class="stack-lg">
+          <div class="stack">
+            <h2 class="h3">Address</h2>
+            <address class="lede">455 W North Ave<br>Chicago, IL 60610</address>
+            <p>Old Town, at North and Cleveland. Near the Sedgwick Brown and Purple Line station.</p>
+            <div class="btn-row">
+              <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=455%20W%20North%20Ave%2C%20Chicago%2C%20IL%2060610%2C%20USA" target="_blank" rel="noopener">Get directions</a>
+            </div>
+          </div>
+          <div class="stack">
+            <h2 class="h3">Call or write</h2>
+            <p class="contact-line"><a href="tel:+13123662195">(312) 366-2195</a></p>
+            <p><a href="mailto:info@thelstation.com">info@thelstation.com</a></p>
+          </div>
+          <div class="stack">
+            <h2 class="h3">Dress code</h2>
+            <p>Smart casual. To keep the room that way, please avoid the items below. Management reserves the right to determine appropriate attire.</p>
+            <details>
+              <summary>What not to wear</summary>
+              <ul>
+                <li>Athletic wear, including gym shorts, leggings, sweatpants or track suits</li>
+                <li>Tank tops, sleeveless undershirts or muscle shirts</li>
+                <li>Graphic or novelty T-shirts</li>
+                <li>Ripped, torn or excessively distressed clothing</li>
+                <li>Flip-flops, slides or beach sandals</li>
+                <li>Athletic sneakers or heavily worn footwear</li>
+                <li>Hats or caps worn indoors</li>
+                <li>Clothing with offensive language or imagery</li>
+                <li>Pajamas or lounge wear</li>
+                <li>Baggy or overly casual attire</li>
+                <li>Strong or overpowering fragrances, including cologne or perfume</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+        <div class="stack-lg">
+          <table class="hours" data-hours><caption class="eyebrow" style="text-align:left;padding-bottom:0.5rem">Hours</caption><tbody></tbody></table>
+          <div class="btn-row">
+            <a class="btn btn-red" href="#/reserve">Reserve a table</a>
+          </div>
+          <form id="vc-form" class="stack" novalidate>
+            <h2 class="h3">Send a message</h2>
+            <div class="field">
+              <label for="vc-name">Name</label>
+              <input type="text" id="vc-name" name="name" autocomplete="name" required>
+              <span class="err" id="vc-name-err" hidden>Enter your name.</span>
+            </div>
+            <div class="field">
+              <label for="vc-reach">Phone or email</label>
+              <input type="text" id="vc-reach" name="reach" required>
+              <span class="err" id="vc-reach-err" hidden>Enter a phone number or email so we can reply.</span>
+            </div>
+            <div class="field">
+              <label for="vc-msg">Message</label>
+              <textarea id="vc-msg" name="message" required></textarea>
+              <span class="err" id="vc-msg-err" hidden>Write a short message.</span>
+            </div>
+            <div class="btn-row"><button class="btn" type="submit">Send message</button></div>
+            <p class="small soft">Demo form. It saves to a demo inbox in your browser and sends nothing.</p>
+            <div class="notice good" id="vc-done" role="status" hidden tabindex="-1">
+              <p><b>Saved to the demo inbox</b></p>
+              <p>Nothing was sent. <a href="#/admin">Open the demo staff inbox</a>.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ================= STAFF INBOX (demo) ================= -->
+<section class="page" data-route="admin" data-title="Staff inbox (demo)" hidden>
+  <div class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Demo only</p>
+      <h1 class="h1" data-page-heading tabindex="-1">Staff inbox</h1>
+      <p>This is a demo inbox. It shows what the forms on this concept saved in this browser. Nothing here was sent anywhere, and there is no login. The live version would sit behind a real staff sign-in.</p>
+    </div>
+  </div>
+  <div class="section">
+    <div class="wrap stack-lg">
+      <div class="inbox-head">
+        <p class="num" id="inbox-count">0 new</p>
+        <div class="btn-row">
+          <button class="btn btn-ghost btn-sm" type="button" id="inbox-sample">Add a sample inquiry</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="inbox-clear">Clear inbox</button>
+        </div>
+      </div>
+      <div class="notice" id="inbox-confirm" hidden>
+        <p>Delete every item in this demo inbox?</p>
+        <div class="btn-row" style="margin-top:0.6rem">
+          <button class="btn btn-red btn-sm" type="button" id="inbox-clear-yes">Delete all</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="inbox-clear-no">Keep them</button>
+        </div>
+      </div>
+      <div class="inbox" id="inbox-list" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#/home" aria-label="The L Station ChopHouse, home"><b>The L Station</b><span>ChopHouse</span></a>
+      <address style="margin-top:0.75rem">455 W North Ave, Chicago, IL 60610<br><a href="tel:+13123662195">(312) 366-2195</a></address>
+    </div>
+    <div>
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="#/menu">Menu</a></li>
+        <li><a href="#/brunch">Sunday brunch</a></li>
+        <li><a href="#/private">Private dining</a></li>
+        <li><a href="#/visit">Visit and dress code</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Book</h2>
+      <ul>
+        <li><a href="#/reserve">Reserve a table</a></li>
+        <li><a href="#/private">Plan a private event</a></li>
+        <li><a href="https://www.instagram.com/thelstationchophouse" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+    <!-- LAUNCH: remove this concept note. -->
+    <div class="foot-note" role="note">
+      <span>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</span>
+      <button type="button" data-concept-open>About this concept</button>
+    </div>
+  </div>
+</footer>
+
+<nav class="action-bar" aria-label="Quick actions">
+  <a href="tel:+13123662195">Call</a>
+  <a class="main" href="#/reserve">Reserve</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=455%20W%20North%20Ave%2C%20Chicago%2C%20IL%2060610%2C%20USA" target="_blank" rel="noopener">Directions</a>
+</nav>
+
+<!-- LAUNCH: remove this panel. -->
+<dialog class="concept" id="concept" aria-labelledby="concept-h">
+  <div class="concept-top">
+    <div class="concept-title">
+      <h2 class="h3" id="concept-h">About this concept</h2>
+      <button class="btn btn-ghost btn-sm" type="button" data-concept-close>Close</button>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Concept notes">
+      <button class="tab" role="tab" type="button" id="ct-today" aria-controls="cp-today" aria-selected="true">Today</button>
+      <button class="tab" role="tab" type="button" id="ct-changed" aria-controls="cp-changed" aria-selected="false" tabindex="-1">What changed</button>
+      <button class="tab" role="tab" type="button" id="ct-plan" aria-controls="cp-plan" aria-selected="false" tabindex="-1">Plan</button>
+      <button class="tab" role="tab" type="button" id="ct-questions" aria-controls="cp-questions" aria-selected="false" tabindex="-1">Questions</button>
+    </div>
+  </div>
+
+  <div class="concept-body" id="cp-today" role="tabpanel" aria-labelledby="ct-today">
+    <p>A look at thelstation.com as it stood on November 26, 2026. The room photography is striking, the menu is real text with prices, and SevenRooms is taking bookings. A few things get in a guest's way.</p>
+    <div class="shots">
+      <figure>
+        <img src="img/before-mobile.webp" width="360" height="800" loading="lazy" alt="Screenshot of the current thelstation.com home page on a phone">
+        <figcaption>Phone. Nov 26, 2026.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/before-desktop.webp" width="960" height="600" loading="lazy" alt="Screenshot of the current thelstation.com home page at laptop width, showing a red blur with the logo at the bottom edge">
+        <figcaption>Laptop width (1280), first screen. Nov 26, 2026.</figcaption>
+      </figure>
+    </div>
+    <h3>The biggest gap: private dining</h3>
+    <p>The Private Room link leaves the site for a Google Form. The Gold Room, its 40 seats and its $1,500 to $3,000 minimums are described only on that form, with no photo. These are the largest checks the restaurant can book, and the site hands them off before saying anything about the room.</p>
+    <h3>Smaller things</h3>
+    <ul>
+      <li>The Order Now button in the header links back to the home page.</li>
+      <li>The Dress Code link in the footer opens a page titled Refund Policy, at /refund-policy.</li>
+      <li>The phone number is plain text, so it cannot be tapped to call on a phone.</li>
+      <li>The site lists hours for Wednesday through Sunday. SevenRooms was also offering Monday tables from 5 PM when checked.</li>
+      <li>The Reservations link goes to SevenRooms. The map card on the menu page links to OpenTable.</li>
+      <li>Short Ribs come with grits and greens on the home page, and with mashed potatoes and veggies on the menu page.</li>
+      <li>In two captures at 1280 wide, the first screen showed the room photo stretched into a red blur with the logo at the bottom edge and no Reserve button in view. Worth a look on a laptop.</li>
+    </ul>
+  </div>
+
+  <div class="concept-body" id="cp-changed" role="tabpanel" aria-labelledby="ct-changed" hidden>
+    <ul>
+      <li><b>Private dining lives on the site.</b> The Gold Room has its own page with the minimums table, a date check that shows the minimum as you type, and an inquiry form with the same questions as the Google Form.</li>
+      <li><b>Inquiries land in a staff inbox.</b> A demo version is at <a href="#/admin" data-concept-close>the staff inbox</a>. Staff can mark an inquiry handled or delete it.</li>
+      <li><b>Reserve from any page.</b> Pick a party and date here, and SevenRooms opens with both filled in. SevenRooms stays the booking system.</li>
+      <li><b>Phone first.</b> Tap to call, and a Call, Reserve and Directions bar stays at the bottom of the screen.</li>
+      <li><b>One menu page.</b> Dinner and Sunday brunch are tabs, with jump links for each section.</li>
+      <li><b>Dress code has a home</b> on the Visit page, next to hours and directions.</li>
+      <li><b>No Order button</b> until there is ordering to link to.</li>
+    </ul>
+    <h3>What is not wired</h3>
+    <p>The two forms save only in this browser. No email is sent and no table is held. Reservation times come from SevenRooms, never from this page. Facts here come from thelstation.com, the SevenRooms page and the private dining form, checked November 26, 2026.</p>
+  </div>
+
+  <div class="concept-body" id="cp-plan" role="tabpanel" aria-labelledby="ct-plan" hidden>
+    <ol>
+      <li>Walk through this concept together and mark what to keep, change or drop.</li>
+      <li>Owner confirms hours, the booking system and the menu, and supplies photos: the Gold Room, the exterior, and more dishes.</li>
+      <li>Connect the private dining form to the events team by email, with a staff sign-in for the inbox.</li>
+      <li>Keep SevenRooms for tables, linked with party and date as shown here.</li>
+      <li>Launch on thelstation.com, redirect the old pages, add the business details search engines read, and remove the concept notes.</li>
+    </ol>
+    <h3>Jason's proposal, open to adjust</h3>
+    <p>A flat fee for the build and launch, with part of it taken as dining credit if that suits you. After launch, either a small monthly plan for menu, hours and photo updates, or a handover with a short training so your team can edit it. The numbers are for the conversation.</p>
+  </div>
+
+  <div class="concept-body" id="cp-questions" role="tabpanel" aria-labelledby="ct-questions" hidden>
+    <ul>
+      <li>Is SevenRooms the main reservation system, or should OpenTable be offered too?</li>
+      <li>Are you open Mondays? If so, what hours should the site show?</li>
+      <li>Who receives private dining inquiries today, and how fast do you like to reply?</li>
+      <li>The Google Form has a second page. What else do you need to know before you quote an event?</li>
+      <li>What is the largest party you take through regular reservations before it becomes a Gold Room event?</li>
+      <li>Grilled oysters list $5 to $18 by style. Is that per oyster or added to the half dozen price?</li>
+      <li>Which sides come with the Short Ribs now?</li>
+      <li>Was the Order Now button meant for pickup or delivery? Is that coming?</li>
+      <li>Do you sell gift cards? They are not on the site today.</li>
+      <li>Who has the Wix login and the domain account for thelstation.com?</li>
+    </ul>
+  </div>
+</dialog>
+
+<script src="js/site.js"></script>
+</body>
+</html>
